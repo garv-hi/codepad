@@ -20,6 +20,10 @@
 </p>
 
 <p align="center">
+  <strong>Try it live:</strong> <a href="https://codepad-web.vercel.app">codepad</a>
+</p>
+
+<p align="center">
   <a href="#features">Features</a> ·
   <a href="#supported-runtimes">Runtimes</a> ·
   <a href="#getting-started">Getting Started</a> ·
