@@ -95,8 +95,8 @@
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/kodepad/kodepad.git
-cd kodepad
+git clonehttps://github.com/garv-hi/codepad
+cd codepad
 npm install
 ```
 
