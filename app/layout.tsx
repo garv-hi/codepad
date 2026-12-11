@@ -48,7 +48,7 @@ const jetBrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CodePad — Multi-Language Compiler & Editor",
+  title: "CodePad - Multi-Language Compiler & Editor",
   description: "Real compilers in your browser paired with a resident assistant that streams code live.",
   icons: {
     icon: "/favicon.svg",
