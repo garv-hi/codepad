@@ -199,13 +199,13 @@ export function PreviewWindow({
             className="flex h-7 cursor-pointer items-center gap-1.5 rounded-md px-2 font-mono text-xs text-zinc-400 transition-colors hover:bg-white/4 hover:text-zinc-200"
           >
             <Zap size={11} className={autoReload ? "fill-fn/30 text-fn" : "text-zinc-500"} />
-            <span>Auto-refresh:</span>
+            <span className="hidden sm:inline">Auto-refresh:</span>
             <span className={autoReload ? "font-semibold text-fn" : "text-zinc-500"}>
               {autoReload ? "On" : "Off"}
             </span>
           </button>
 
-          <span className="mx-0.5 h-3.5 w-[1px] shrink-0 bg-white/10" />
+          <span className="mx-0.5 hidden h-3.5 w-[1px] shrink-0 bg-white/10 sm:inline-block" />
 
           <button
             onClick={handleManualRefresh}
@@ -214,10 +214,10 @@ export function PreviewWindow({
             className="flex h-7 cursor-pointer items-center gap-1.5 rounded-md px-2 font-mono text-xs text-zinc-400 transition-colors hover:bg-white/4 hover:text-zinc-200"
           >
             <RotateCcw size={12} className={isUpdating ? "animate-spin text-fn" : "text-zinc-400"} />
-            <span>Reload</span>
+            <span className="hidden sm:inline">Reload</span>
           </button>
 
-          <span className="mx-0.5 h-3.5 w-[1px] shrink-0 bg-white/10" />
+          <span className="mx-0.5 hidden h-3.5 w-[1px] shrink-0 bg-white/10 sm:inline-block" />
 
           <button
             onClick={handleOpenNewTab}
@@ -226,7 +226,7 @@ export function PreviewWindow({
             className="flex h-7 cursor-pointer items-center gap-1.5 rounded-md px-2 font-mono text-xs font-medium text-white transition-colors hover:bg-white/6 hover:text-white"
           >
             <ExternalLink size={12} className="text-white" />
-            <span>Open Tab</span>
+            <span className="hidden sm:inline">Open Tab</span>
           </button>
         </div>
       </div>

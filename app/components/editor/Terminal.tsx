@@ -211,10 +211,10 @@ export default function Terminal({
               handleCopy();
             }}
             title="Copy terminal output"
-            className="flex h-7.5 cursor-pointer items-center gap-1.5 rounded-md border border-white/10 bg-white/4 px-2.5 font-mono text-xs font-medium text-zinc-300 transition-all hover:bg-white/8 hover:text-white"
+            className="flex h-7.5 cursor-pointer items-center gap-1.5 rounded-md border border-white/10 bg-white/4 px-2 font-mono text-xs font-medium text-zinc-300 transition-all hover:bg-white/8 hover:text-white sm:px-2.5"
           >
             {copied ? <Check size={14} className="text-ok" /> : <Copy size={14} />}
-            <span>{copied ? "Copied!" : "Copy"}</span>
+            <span className="hidden sm:inline">{copied ? "Copied!" : "Copy"}</span>
           </button>
 
           <button
@@ -223,10 +223,10 @@ export default function Terminal({
               handleClear();
             }}
             title="Clear terminal"
-            className="flex h-7.5 cursor-pointer items-center gap-1.5 rounded-md border border-white/10 bg-white/4 px-2.5 font-mono text-xs font-medium text-zinc-300 transition-all hover:bg-white/8 hover:text-white"
+            className="flex h-7.5 cursor-pointer items-center gap-1.5 rounded-md border border-white/10 bg-white/4 px-2 font-mono text-xs font-medium text-zinc-300 transition-all hover:bg-white/8 hover:text-white sm:px-2.5"
           >
             <Trash2 size={14} />
-            <span>Clear</span>
+            <span className="hidden sm:inline">Clear</span>
           </button>
         </div>
       </div>

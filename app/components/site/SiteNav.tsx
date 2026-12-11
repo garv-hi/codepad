@@ -65,6 +65,12 @@ export function SiteNav({ mounted }: { mounted: boolean }) {
         </div>
 
         <div className="flex items-center gap-2.5">
+          <Link
+            href="/editor"
+            className="inline-flex h-8 items-center rounded-lg bg-fn px-3 text-xs font-semibold text-tndark transition-colors hover:bg-fn/90 md:hidden"
+          >
+            Editor
+          </Link>
           <UserButton size="md" />
         </div>
       </div>

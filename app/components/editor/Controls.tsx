@@ -56,8 +56,8 @@ export default function Controls({
   };
 
   return (
-    <header className="z-20 flex h-11 shrink-0 select-none items-center justify-between border-b border-white/8 bg-tndark px-3.5">
-      <div className="flex items-center gap-3">
+    <header className="z-20 flex h-11 shrink-0 select-none items-center justify-between gap-2 border-b border-white/8 bg-tndark px-2.5 sm:px-3.5">
+      <div className="flex min-w-0 items-center gap-2 sm:gap-3">
         <Link
           className="flex shrink-0 items-center gap-2 text-white transition-opacity hover:opacity-85"
           href="/"
@@ -68,7 +68,7 @@ export default function Controls({
           </span>
         </Link>
 
-        <span className="h-3.5 w-[1px] shrink-0 bg-white/10" />
+        <span className="hidden h-3.5 w-[1px] shrink-0 bg-white/10 sm:inline-block" />
 
         <div className="flex items-center gap-2">
           {onSelectLanguage && (
@@ -111,13 +111,13 @@ export default function Controls({
           disabled={isAgentWriting}
           type="button"
           title={isAgentWriting ? "AI is generating code..." : "Save code as file (download)"}
-          className="flex h-7 cursor-pointer items-center gap-1.5 rounded-md px-2 font-mono text-xs text-zinc-400 transition-colors hover:bg-white/5 hover:text-zinc-200 disabled:cursor-default disabled:opacity-30"
+          className="hidden h-7 cursor-pointer items-center gap-1.5 rounded-md px-2 font-mono text-xs text-zinc-400 transition-colors hover:bg-white/5 hover:text-zinc-200 disabled:cursor-default disabled:opacity-30 sm:flex"
         >
           <Download size={12} />
           <span className="hidden lg:inline">Save</span>
         </button>
 
-        <span className="mx-1 h-3.5 w-[1px] shrink-0 bg-white/10" />
+        <span className="mx-0.5 hidden h-3.5 w-[1px] shrink-0 bg-white/10 sm:mx-1 sm:inline-block" />
 
         <button
           onClick={onClick}
@@ -152,7 +152,7 @@ export default function Controls({
           </>
         )}
 
-        <span className="mx-1 h-3.5 w-[1px] shrink-0 bg-white/10" />
+        <span className="mx-0.5 hidden h-3.5 w-[1px] shrink-0 bg-white/10 sm:mx-1 sm:inline-block" />
         <UserButton size="sm" />
       </div>
     </header>
